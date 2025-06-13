@@ -31,7 +31,7 @@ conda env create -f FrameDet.yml
 **Image Embedding**: We mainly use the [transformers library](https://huggingface.co/docs/transformers/en/index) and install [dinov2](https://github.com/facebookresearch/dinov2) as explained on github.
 
 
-**Multi-Cut**: We use the implementation by [B. Andres et al.](https://github.com/bjoern-andres/graph.git). We use [ccmake](https://cmake.org/cmake/help/latest/manual/ccmake.1.html) to compile the C++ code.
+**Multi-Cut**: We use the implementation by [B. Andres et al.](https://github.com/bjoern-andres/graph.git). We use [ccmake](https://cmake.org/cmake/help/latest/manual/ccmake.1.html) to compile the C++ code. Include solve_regular.cxx in ./graph/src/command-line-tools/ of the multi-cut implementation.
 
 
 **Datasets**: We use [ImageNette, ImageWoof](https://github.com/fastai/imagenette?tab=readme-ov-file), and [ClimateTV](https://github.com/KathPra/Datasets_ClimateVisions). Please make sure to have one folder per dataset which can enter into the embedding script.
@@ -70,8 +70,6 @@ In our work we ablate the calibration term cal on two datasets, ImageNette and I
 
 <!DOCTYPE html>
 <html>
-<head>
-</head>
 <body>
     <table>
         <tr>
